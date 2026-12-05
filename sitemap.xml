@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://webxc.eu.org/tags/index.html</loc>
+    <loc>https://webxc.eu.org/tags/</loc>
     
     <lastmod>2026-12-05</lastmod>
     
@@ -29,7 +29,34 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/categories/index.html</loc>
+    <loc>https://webxc.eu.org/categories/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/404922574/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/598947694/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/3782454218/</loc>
     
     <lastmod>2026-12-05</lastmod>
     
@@ -218,33 +245,6 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/404922574/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/598947694/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/3782454218/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://webxc.eu.org/post/3225342091/</loc>
     
     <lastmod>2026-12-05</lastmod>
@@ -354,42 +354,6 @@
   
   <url>
     <loc>https://webxc.eu.org/post/d97/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/32dr/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/fr67/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/62fr/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/2868157445/</loc>
     
     <lastmod>2026-12-05</lastmod>
     
@@ -524,7 +488,34 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/ds2s/</loc>
+    <loc>https://webxc.eu.org/post/32dr/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/fr67/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/62fr/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/2868157445/</loc>
     
     <lastmod>2026-12-05</lastmod>
     
@@ -651,6 +642,15 @@
   
   <url>
     <loc>https://webxc.eu.org/post/aw92/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/ds2s/</loc>
     
     <lastmod>2026-12-05</lastmod>
     
@@ -830,6 +830,15 @@
   </url>
   
   <url>
+    <loc>https://webxc.eu.org/post/2060311811/</loc>
+    
+    <lastmod>2026-12-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://webxc.eu.org/post/re32/</loc>
     
     <lastmod>2026-12-05</lastmod>
@@ -839,7 +848,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/2060311811/</loc>
+    <loc>https://webxc.eu.org/post/as67/</loc>
     
     <lastmod>2026-12-05</lastmod>
     
@@ -884,16 +893,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/as67/</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/link/index.html</loc>
+    <loc>https://webxc.eu.org/link/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -902,7 +902,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/about/index.html</loc>
+    <loc>https://webxc.eu.org/about/</loc>
     
     <lastmod>2022-09-16</lastmod>
     
@@ -927,13 +927,6 @@
     <priority>1.0</priority>
   </url>
 
-  
-  <url>
-    <loc>https://webxc.eu.org/tags/Ajax%E7%AC%94%E8%AE%B0/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
   
   <url>
     <loc>https://webxc.eu.org/tags/GitHub/</loc>
@@ -1103,14 +1096,14 @@
     <priority>0.2</priority>
   </url>
   
-
-  
   <url>
-    <loc>https://webxc.eu.org/categories/Ajax%E7%AC%94%E8%AE%B0/</loc>
+    <loc>https://webxc.eu.org/tags/Ajax%E7%AC%94%E8%AE%B0/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
+  
+
   
   <url>
     <loc>https://webxc.eu.org/categories/GitHub/</loc>
@@ -1275,6 +1268,13 @@
   
   <url>
     <loc>https://webxc.eu.org/categories/%E7%BD%91%E7%BB%9C%E5%8D%8F%E8%AE%AE/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/categories/Ajax%E7%AC%94%E8%AE%B0/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
