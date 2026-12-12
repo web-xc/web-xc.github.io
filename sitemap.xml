@@ -65,15 +65,6 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/264246537/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://webxc.eu.org/post/60656315/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -83,7 +74,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/2847555892/</loc>
+    <loc>https://webxc.eu.org/post/264246537/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -93,6 +84,15 @@
   
   <url>
     <loc>https://webxc.eu.org/post/612580791/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/2847555892/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -299,15 +299,6 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/4073997736/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://webxc.eu.org/post/3667985617/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -317,7 +308,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/3708079626/</loc>
+    <loc>https://webxc.eu.org/post/4073997736/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -327,6 +318,15 @@
   
   <url>
     <loc>https://webxc.eu.org/post/913502167/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/3708079626/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -372,42 +372,6 @@
   
   <url>
     <loc>https://webxc.eu.org/post/d97/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/cd32/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/32dr/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/fr67/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/62fr/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -479,7 +443,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/sr32/</loc>
+    <loc>https://webxc.eu.org/post/ce68/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -488,7 +452,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/ce68/</loc>
+    <loc>https://webxc.eu.org/post/sr32/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -507,6 +471,42 @@
   
   <url>
     <loc>https://webxc.eu.org/post/df7d/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/cd32/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/32dr/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/fr67/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/62fr/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -587,7 +587,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/fn32/</loc>
+    <loc>https://webxc.eu.org/post/ew32/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -596,7 +596,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/ew32/</loc>
+    <loc>https://webxc.eu.org/post/fn32/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -677,6 +677,15 @@
   </url>
   
   <url>
+    <loc>https://webxc.eu.org/post/7f86/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://webxc.eu.org/post/623e/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -687,15 +696,6 @@
   
   <url>
     <loc>https://webxc.eu.org/post/fd38/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://webxc.eu.org/post/7f86/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -740,15 +740,6 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/1676184089/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://webxc.eu.org/post/34/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -758,7 +749,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/3340407448/</loc>
+    <loc>https://webxc.eu.org/post/1676184089/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -768,6 +759,15 @@
   
   <url>
     <loc>https://webxc.eu.org/post/3032259293/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://webxc.eu.org/post/3340407448/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -812,7 +812,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/re32/</loc>
+    <loc>https://webxc.eu.org/post/2060311811/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -821,7 +821,7 @@
   </url>
   
   <url>
-    <loc>https://webxc.eu.org/post/2060311811/</loc>
+    <loc>https://webxc.eu.org/post/re32/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
