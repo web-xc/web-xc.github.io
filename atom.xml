@@ -4,7 +4,7 @@
   <subtitle>小城故事 记录生活和学习文章</subtitle>
   <link href="https://webxc.eu.org/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://webxc.eu.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-24T07:42:34.816Z</updated>
+  <updated>2026-12-24T08:53:28.749Z</updated>
   <id>https://webxc.eu.org/</id>
   <author><name>小城故事</name></author>
   <generator>LIQUID</generator>
@@ -12,7 +12,7 @@
     <title>生成式 UI 与浏览器 RAG</title>
     <link href="https://webxc.eu.org/post/916472305/"/>
     <id>https://webxc.eu.org/post/916472305/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.749Z</updated>
     <published>2026-12-09T09:40:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">前一篇讲的是”怎么把模型的字一个个吐出来”。这一篇往上走一层，聊两个更激进的方向：让模型直接决定 界面长什么样 ，以及在 浏览器本地 做检索。 两个话题都容易被讲得很玄，实际落地时边界很清楚。 生成式 UI：别让模型写代码 最直觉的做法是让模型输出 JSX HTML，然后渲染。这个方案不要碰，理由不是”效果不好”，是”没法兜底”： 输出不可预测，一段 onerror 就能注入脚本。 样式无法约束，同一个页面会出现五种圆角。 出错时你拿到</summary>
@@ -25,7 +25,7 @@
     <title>把流式输出真正做对</title>
     <link href="https://webxc.eu.org/post/528390417/"/>
     <id>https://webxc.eu.org/post/528390417/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.749Z</updated>
     <published>2026-12-09T09:20:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">接入大模型之后，前端最先感受到的变化不是”更智能”，而是”更慢”。 一次完整的响应动辄十几秒，如果等全文生成完再渲染，用户盯着转圈的时间足够关掉页面。所以流式不是体验优化，是及格线。 但流式做起来远不止”读一个 stream”这么简单。这篇把几个真正会踩的坑讲清楚。 传输方式怎么选 方式 单向流 自动重连 穿透代理 适用 SSE（ text/event-stream ） 是 是 好 绝大多数对话场景 fetch + ReadableSt</summary>
@@ -38,7 +38,7 @@
     <title>多 Agent 协作：什么时候有用</title>
     <link href="https://webxc.eu.org/post/730561284/"/>
     <id>https://webxc.eu.org/post/730561284/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.749Z</updated>
     <published>2026-12-09T09:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">“一个 Agent 不够，那就多来几个”——这个思路听起来很合理，实际落地时经常变成：延迟翻三倍、成本翻五倍、效果变差。 先把结论放前面： 绝大多数场景，单个 Agent 加好用的工具就够了。 多 Agent 只在三种特定情况下值得，下面会逐个讲。 三种常见拓扑 主管-工人（Orchestrator-Worker） 一个主 Agent 拆任务、分派，几个工人并行干活，主 Agent 汇总。 适合：任务之间 没有依赖 ，可以并行。比如同时</summary>
@@ -51,7 +51,7 @@
     <title>Agent 上下文工程</title>
     <link href="https://webxc.eu.org/post/419275063/"/>
     <id>https://webxc.eu.org/post/419275063/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.749Z</updated>
     <published>2026-12-09T08:40:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">模型能力上来之后，很多 Agent 的瓶颈已经不是”想不出来”，而是”看不到”。 跑了十几轮之后开始胡编、工具调用参数莫名少一个字段、明明前面查到了答案又去查一遍——这些表现背后往往是同一个原因： 上下文被塞爆了，或者关键信息被后来的噪音挤掉了 。 上下文是预算，不是仓库 先说一个容易搞反的直觉：窗口越大越好。 实际不是。窗口从 8k 涨到 200k，能塞的东西多了，但 注意力没有同比变强 。中间位置的信息会被稀释，长上下文里”看得见但</summary>
@@ -64,7 +64,7 @@
     <title>Agent 的理解</title>
     <link href="https://webxc.eu.org/post/682014739/"/>
     <id>https://webxc.eu.org/post/682014739/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.749Z</updated>
     <published>2026-12-09T08:20:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">很多人第一次接触 Agent，是从一句”给它一个目标，它自己想办法完成”开始的。但真正动手写的时候会发现，代码里并没有任何”自己想办法”的魔法，全部是一段很朴素的循环。 这篇文章想讲清楚：Agent 和”调用一次模型”到底差在哪，一个能跑的最小循环长什么样，以及 什么时候你不该用 Agent 。 一次调用解决不了什么 单次调用是这样一个函数： 它的能力边界由提示词决定。你想让它查天气，只能在提示词里把天气贴进去；你想让它改代码，只能把代</summary>
@@ -77,7 +77,7 @@
     <title>16 个前端冷知识</title>
     <link href="https://webxc.eu.org/post/913502167/"/>
     <id>https://webxc.eu.org/post/913502167/</id>
-    <updated>2026-12-24T07:42:34.838Z</updated>
+    <updated>2026-12-24T08:53:28.777Z</updated>
     <published>2026-05-03T14:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">abbrlink: ‘0’ “这个Bug我调了俩小时！” “早知道有这个属性就好了……” 这种对话，在程序员之间可以说是太常见了。 很多问题，一旦知道诀窍，三五分钟就能解决；可如果不知道，很可能就需要耗上大半天的时间去处理。 于是我就决定，把这些平时可能没人专门讲，但又特别实用的前端冷知识整理了一下，保准你看完有收获。 1. CSS中的:hover伪类也可以用于非链接元素 很多人以为:hover只能用在a标签上，其实不然！任何元素都可以</summary>
@@ -88,7 +88,7 @@
     <title>前端大屏方案</title>
     <link href="https://webxc.eu.org/post/91350567/"/>
     <id>https://webxc.eu.org/post/91350567/</id>
-    <updated>2026-12-24T07:42:34.838Z</updated>
+    <updated>2026-12-24T08:53:28.777Z</updated>
     <published>2026-05-03T14:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">abbrlink: ‘0’ 方案 一句话总结 适合场景 不适合场景 scale 整体等比缩放，简单粗暴 比例固定的展示型大屏 超宽屏 非标比例 有交互 vw vh 视口单位，真正的流式适配 需要铺满全屏的响应式大屏 ECharts 字体适配麻烦 rem 根字体驱动，移动端经典方案 内容丰富、组件化开发 配置繁琐，效果接近 scale 混合方案 rem 管布局 + vw 管字体 + JS 管图表 生产级项目 小 demo 用不着 我的推荐</summary>
@@ -99,7 +99,7 @@
     <title>大屏自适应方案</title>
     <link href="https://webxc.eu.org/post/913502254/"/>
     <id>https://webxc.eu.org/post/913502254/</id>
-    <updated>2026-12-24T07:42:34.838Z</updated>
+    <updated>2026-12-24T08:53:28.777Z</updated>
     <published>2026-05-03T14:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">abbrlink: ‘0’ 引言：大屏适配的痛点与破局之道 在数据可视化大屏项目中，开发者常常面临这样的困境： 同样的设计稿，在1920×1080屏幕上完美显示，到了3840×2160或1366×768的屏幕上却面目全非 。文字溢出、布局错乱、图表变形…这些问题的根源在于传统的px单位无法适应多变的屏幕环境。 今天，我将分享一种 JS+CSS协同作战的大屏自适应方案 ，它不仅解决了适配问题，还保持了代码的优雅与可维护性。 一、方案核心思</summary>
@@ -110,7 +110,7 @@
     <title>常见前端面试题</title>
     <link href="https://webxc.eu.org/post/ds23/"/>
     <id>https://webxc.eu.org/post/ds23/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-08-28T10:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">1.重绘和回流 1.浏览器是如何进行界面渲染的 解析 (Parser) HTML, 生成DOM树(DOM Tree) 同时解析 (Parser) CSS, 生成样式规则(Style Rules) 根据DOM树和样式规则, 生成渲染树(Render Tree) 进行布局 Layout(回流 重排):根据生成的渲染树, 得到节点的几何信息 (位置，大小) 进行绘制 Painting(重绘): 根据计算和获取的信息进行整个页面的绘制 Disp</summary>
@@ -121,7 +121,7 @@
     <title>硅谷甄选运营平台</title>
     <link href="https://webxc.eu.org/post/fe33/"/>
     <id>https://webxc.eu.org/post/fe33/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-07-25T19:55:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">硅谷甄选运营平台 此次教学课程为硅谷甄选运营平台项目,包含运营平台项目模板从0到1开发，以及数据大屏幕、权限等业务。 此次教学课程涉及到技术栈包含***:vue3+TypeScript+vue-router+pinia+element-plus+axios+echarts***等技术栈。 一、vue3组件通信方式 通信仓库地址: https://gitee.com/jch1011/vue3_communication.git 不管是vu</summary>
@@ -132,7 +132,7 @@
     <title>Vue第三天</title>
     <link href="https://webxc.eu.org/post/ew32/"/>
     <id>https://webxc.eu.org/post/ew32/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-07-17T02:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">1. Vue.text内置指令 v-text指令: 向所在节点中渲染文本内容 与插值语法的区别: v-text会替换掉节点中的内容, 则不会 目前学过的指令: v-bind: 单项绑定解析表达式, 可简写为 :xxx v-model: 双向数据绑定 v-for: 遍历数组 对象 字符串 v-on: 绑定事件监听, 可简写为 @click v-if: 条件渲染 (动态控制节点是否存在) v-else: 条件渲染 (动态控制节点是否存在) </summary>
@@ -143,7 +143,7 @@
     <title>Vue第二天</title>
     <link href="https://webxc.eu.org/post/aw92/"/>
     <id>https://webxc.eu.org/post/aw92/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-07-15T19:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">1. 天气案例-计算属性实现-computed-methods 2. 天气案例-监听属性watch实现-immediate 当被监视的属性变化时, 回调函数自动调用, 进行相关操作 监视的属性必须存在, 才能进行监视 监视属性的两种写法: 3. 天气案例-深度监视实现-watch-deep Vue中的watch默认不监视对象内部值的改变(一层) 配置deep:true 可以监视对象内部值改变(多层) Vue自身可以监视对象内部值的改变,</summary>
@@ -154,7 +154,7 @@
     <title>Vue第一天</title>
     <link href="https://webxc.eu.org/post/ou67/"/>
     <id>https://webxc.eu.org/post/ou67/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-07-13T20:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Vue第一天 1. vue初始 创建vue实例对象 让vue工作, 就必须创建一个vue实例 且要传入一个配置对象 box容器的代码依然符合html规范 只是混入了特殊vue语法 box容器里的代码称为: Vue模板 vue实例和容器是一一对应的 中要写js表达式 且xxx可自动读取data中所有属性 一旦data中数据改变 页面用到的数据也会自动更新 2. vue的模板 指令语法 Vue模板语法有2大类: 1. 插值语法 功能: 用于</summary>
@@ -165,7 +165,7 @@
     <title>Vue框架笔记</title>
     <link href="https://webxc.eu.org/post/fn32/"/>
     <id>https://webxc.eu.org/post/fn32/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-07-04T17:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Vue框架笔记 Vue全家桶笔记: 点击查看 Vue笔记语雀版: 点击查看 脚手架文件结构 关于不同版本的Vue vue.js与vue.runtime.xxx.js的区别： vue.js是完整版的Vue，包含：核心功能 + 模板解析器。 vue.runtime.xxx.js是运行版的Vue，只包含：核心功能；没有模板解析器。 因为vue.runtime.xxx.js没有模板解析器，所以不能使用template这个配置项，需要使用rend</summary>
@@ -176,7 +176,7 @@
     <title>ES6模块化与Webpack入门</title>
     <link href="https://webxc.eu.org/post/fe15/"/>
     <id>https://webxc.eu.org/post/fe15/</id>
-    <updated>2026-12-24T07:42:34.835Z</updated>
+    <updated>2026-12-24T08:53:28.774Z</updated>
     <published>2023-06-21T18:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">vue将每一个组件看作是一个独立的模块 (类似于nodejs中的) 模块化，而组件导入 import 和导出 exports 其实使用的是ES6新增的模块化语法 es6官网模块化语法： https://es6.ruanyifeng.com/#docs/module 谷歌浏览器测试ES6的模块化语法, 必须要使用live-server插件运行index才可以 1. ES6模块化默认导入导出 1. ES6导入语法 import xxx fr</summary>
@@ -187,7 +187,7 @@
     <title>Vue前置JS功底</title>
     <link href="https://webxc.eu.org/post/fe11/"/>
     <id>https://webxc.eu.org/post/fe11/</id>
-    <updated>2026-12-24T07:42:34.835Z</updated>
+    <updated>2026-12-24T08:53:28.774Z</updated>
     <published>2023-06-21T02:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">1. JS值类型与引用类型的区别 1. 值类型 简单数据类型: string、number、boolean、undefined、null 值存在栈中 赋值拷贝也是栈数据 修改拷贝数据对原数据没有影响 2.引用类型 复杂数据类型: Array、function、Object 栈中存储地址 堆中存储数据 赋值时拷贝的是栈地址 修改拷贝数据(堆)对原数据有影响 3. 变量修改 栈与堆的区别 2. 字符串方法 3. 数组的增删改查方法以及返回值</summary>
@@ -198,7 +198,7 @@
     <title>跨域的基本概念</title>
     <link href="https://webxc.eu.org/post/fe10/"/>
     <id>https://webxc.eu.org/post/fe10/</id>
-    <updated>2026-12-24T07:42:34.835Z</updated>
+    <updated>2026-12-24T08:53:28.774Z</updated>
     <published>2023-06-20T02:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">1. 跨域是什么: ajax地址 和 页面地址 不同源 浏览器使用ajax时, 如果请求接口地址和当前打开页面地址不同源, 称为跨域 ajax地址: 跨域只会出现在ajax请求中, 其他的请求没有跨域 页面地址: location.href地址栏 不同源: 浏览器同源策略: 协议名、端口号、主机ip都一致 当页面发生跨域, 就会产生一个固定格式的报错 只要是跨域, 就一定会出现下面这种格式的报错, 但这种格式报错原因有很多, 比如基地址</summary>
@@ -209,7 +209,7 @@
     <title>NPM的基本使用</title>
     <link href="https://webxc.eu.org/post/fr23/"/>
     <id>https://webxc.eu.org/post/fr23/</id>
-    <updated>2026-12-24T07:42:34.835Z</updated>
+    <updated>2026-12-24T08:53:28.774Z</updated>
     <published>2023-06-19T02:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">NPM的基本使用 1. 初始化NPM 会生成package.json配置文件, -y 会所有选项为默认 2. 下载NPM包 会生成node_modules文件夹 会有很多文件夹和依赖 因为模块化 会生成package-lock.json文件 package.json里dependencies会记录项目使用的包、对应版本等.. package.json里devDependencies会记录项目使用的开发依赖的包 package-lock.</summary>
@@ -220,7 +220,7 @@
     <title>Node.js的基本使用</title>
     <link href="https://webxc.eu.org/post/fs68/"/>
     <id>https://webxc.eu.org/post/fs68/</id>
-    <updated>2026-12-24T07:42:34.835Z</updated>
+    <updated>2026-12-24T08:53:28.774Z</updated>
     <published>2023-06-18T02:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Node.js的基本使用 Vscode中的Node.js代码提示插件: npm install –save-dev @types node 1. Node客户端与服务端JS的区别: 浏览器JS部分: 变量、运算符、流程控制、数据类型、DOM、BOM 服务端node.js只有一个部分: ECMAScript 在node.js中不能执行DOM、BOM 2 .模块化开发思想 将大文件拆分为小文件, 然后用 特定语法组合在一起 好处: 1.用什</summary>
@@ -231,7 +231,7 @@
     <title>黑马头条-数据管理平台</title>
     <link href="https://webxc.eu.org/post/re32/"/>
     <id>https://webxc.eu.org/post/re32/</id>
-    <updated>2026-12-24T07:42:34.832Z</updated>
+    <updated>2026-12-24T08:53:28.772Z</updated>
     <published>2023-06-14T18:55:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">01.项目介绍 目标 介绍我们要做的项目，为何做，以及怎么做 讲解 黑马头条-数据管理平台：对IT资讯移动网站的数据，进行数据管理 数据管理平台-演示：配套代码在本地运行 移动网站-演示： http: geek.itheima.net 功能： 1.登录和权限判断 2.查看文章内容列表（筛选，分页） 3.编辑文章（数据回显） 4.删除文章 5.发布文章（图片上传，富文本编辑器） 小结 黑马头条-数据管理平台，是什么样网站，要完成哪些功能？</summary>
@@ -242,7 +242,7 @@
     <title>ES6-Promise语法与原理</title>
     <link href="https://webxc.eu.org/post/pr67/"/>
     <id>https://webxc.eu.org/post/pr67/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.750Z</updated>
     <published>2023-06-11T14:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">01. Promise作用: 解决回调地狱 1.1 回调地狱: 异步回调 层层嵌套 1.2 js代码分为2种: 同步(默认) 异步 同步: 按照顺序立即执行 异步: 没有顺序 延迟执行 (事件、定时器、ajax) 1.3 层层嵌套: 02. Promise语法 2.1 调用构造函数 创建Promise实例 2.2 调用Promise实例对象的then catch方法 resolve本质就是调用res res是形参 resolve(1)是</summary>
@@ -253,7 +253,7 @@
     <title>Ajax第四天</title>
     <link href="https://webxc.eu.org/post/or01/"/>
     <id>https://webxc.eu.org/post/or01/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.750Z</updated>
     <published>2023-06-08T02:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Day04_AJAX进阶 知识点自测 看如下标签回答如下问题？ 当选中第二个 option 时, JS 中获取下拉菜单 select 标签的 value 属性的值是多少? 答案 南京 页面上看到的是北京, 还是北京市等？ 答案 北京市 我给 select 标签的 value 属性赋予”南京”会有什么效果？ 答案 什么效果都没有, 没有没有一个option选项的value能匹配 目录 同步代码和异步代码 回调函数地狱和 Promise 链</summary>
@@ -264,7 +264,7 @@
     <title>Ajax第三天</title>
     <link href="https://webxc.eu.org/post/fs67/"/>
     <id>https://webxc.eu.org/post/fs67/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.750Z</updated>
     <published>2023-06-06T18:20:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Day03_AJAX原理 知识点自测 以下哪个方法可以把 JS 数据类型转成 JSON 字符串类型? A. JSON.stringify() B. JSON.parse() 答案 选择A 以下哪个方法，会延迟一段时间后，再执行函数体，并执行一次就停止? A. setTimeout(函数体, 毫秒值) B. setInterval(函数体, 毫秒值) 答案 选择A 下面代码 result 结果是多少? A. true B. 大于 C. 2</summary>
@@ -275,7 +275,7 @@
     <title>Ajax第二天</title>
     <link href="https://webxc.eu.org/post/aw67/"/>
     <id>https://webxc.eu.org/post/aw67/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.750Z</updated>
     <published>2023-06-02T18:50:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Day02_AJAX综合案例 知识点自测 以下代码运行结果是什么？（考察扩展运算符的使用） A：报错 B：18 答案 B正确 什么是事件委托？ A：只能把单击事件委托给父元素绑定 B：可以把能冒泡的事件，委托给已存在的向上的任意标签元素绑定 答案 B正确 事件对象e.target作用是什么? A：获取到这次触发事件相关的信息 B：获取到这次触发事件目标标签元素 答案 B正确 如果获取绑定在标签上自定义属性的值10？ A：div标签对象.</summary>
@@ -286,7 +286,7 @@
     <title>Ajax第一天</title>
     <link href="https://webxc.eu.org/post/as67/"/>
     <id>https://webxc.eu.org/post/as67/</id>
-    <updated>2026-12-24T07:42:34.816Z</updated>
+    <updated>2026-12-24T08:53:28.749Z</updated>
     <published>2023-05-31T15:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">Ajax第一天 – ajax概念 – axios的使用 – HTTP协议 知识点自测 如下对象取值的方式哪个正确? A: obj.a B: obj()a 答案 A选项正确 哪个赋值会让浏览器解析成标签显示? A: ul.innerText str B: ul.innerHTML str 答案 选择B, innerText会把字符串当做普通文本现在在ul标签之间, innerHTML会试着把字符串解析成标签, 如果是普通文本则显示普通文本</summary>
@@ -297,7 +297,7 @@
     <title>JS进阶复习</title>
     <link href="https://webxc.eu.org/post/de23/"/>
     <id>https://webxc.eu.org/post/de23/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-05-14T15:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">JS第一天: 作用域: 全局 局部: 块级 函数 …. 作用域链 JS垃圾回收机制GC, 内存分配, 内存使用, 内存回收 全局作用域浏览器关了才回收, 函数作用域执行完后才回收 闭包 内部函数+外部函数的变量 变量和函数的提升 函数的动态参数和剩余参数–展开表达式 箭头函数: this指向上一个作用域的this 数组解构, 多维数组 对象解构, 多维对象 forEach: 循环遍历数组对象 filter数组筛选: 会返回一个新数组 价</summary>
@@ -308,7 +308,7 @@
     <title>JS进阶第四天</title>
     <link href="https://webxc.eu.org/post/fe66/"/>
     <id>https://webxc.eu.org/post/fe66/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-05-11T13:00:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">JavaScript进阶 – 第四天 深浅拷贝 浅拷贝 首先浅拷贝和深拷贝只针对引用类型 浅拷贝：拷贝的是地址 常见方法： 拷贝对象：Object.assgin() 展开运算符 {…obj} 拷贝对象 拷贝数组：Array.prototype.concat() 或者 […arr] 如果是简单数据类型拷贝值，引用数据类型拷贝的是地址 (简单理解： 如果是单层对象，没问题，如果有多层就有问题) 深拷贝 首先浅拷贝和深拷贝只针对引用类型 深拷</summary>
@@ -319,7 +319,7 @@
     <title>JS进阶第三天</title>
     <link href="https://webxc.eu.org/post/fe99/"/>
     <id>https://webxc.eu.org/post/fe99/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-05-10T15:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">JS进阶第三天 JavaScript进阶 – 第三天 了解构造函数原型对象的语法特征，掌握 JavaScript 中面向对象编程的实现方式，基于面向对象编程思想实现 DOM 操作的封装。 了解面向对象编程的一般特征 掌握基于构造函数原型对象的逻辑封装 掌握基于原型对象实现的继承 理解什么原型链及其作用 能够处理程序异常提升程序执行的健壮性 编程思想 学习 JavaScript 中基于原型的面向对象编程序的语法实现，理解面向对象编程的特征</summary>
@@ -330,7 +330,7 @@
     <title>JS进阶第二天</title>
     <link href="https://webxc.eu.org/post/us87/"/>
     <id>https://webxc.eu.org/post/us87/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-05-04T17:20:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">JavaScript进阶 – 第二天 了解面向对象编程的基础概念及构造函数的作用，体会 JavaScript 一切皆对象的语言特征，掌握常见的对象属性和方法的使用。 了解面向对象编程中的一般概念 能够基于构造函数创建对象 理解 JavaScript 中一切皆对象的语言特征 理解引用对象类型值存储的的特征 掌握包装类型对象常见方法的使用 深入对象 了解面向对象的基础概念，能够利用构造函数创建对象。 构造函数 构造函数是专门用于创建对象的函</summary>
@@ -341,7 +341,7 @@
     <title>JS进阶第一天</title>
     <link href="https://webxc.eu.org/post/re67/"/>
     <id>https://webxc.eu.org/post/re67/</id>
-    <updated>2026-12-24T07:42:34.836Z</updated>
+    <updated>2026-12-24T08:53:28.775Z</updated>
     <published>2023-04-26T08:30:00.000Z</published>
     <author><name>小城故事</name></author>
     <summary type="text">JavaScript进阶 – 第一天 学习作用域、变量提升、闭包等语言特征，加深对 JavaScript 的理解，掌握变量赋值、函数声明的简洁语法，降低代码的冗余度。 理解作用域对程序执行的影响 能够分析程序执行的作用域范围 理解闭包本质，利用闭包创建隔离作用域 了解什么变量提升及函数提升 掌握箭头函数、解析剩余参数等简洁语法 作用域 了解作用域对程序执行的影响及作用域链的查找机制，使用闭包函数创建隔离作用域避免全局变量污染。 作用域（</summary>
